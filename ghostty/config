@@ -1,0 +1,4 @@
+# Ghostty Configuration
+# https://ghostty.org/docs/config
+
+theme = GitLab Dark

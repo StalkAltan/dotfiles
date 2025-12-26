@@ -1,0 +1,6 @@
+[tools]
+bun = "latest"
+node = "24"
+python = "3"
+rust = "latest"
+zig = "latest"
